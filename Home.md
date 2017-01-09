@@ -4,7 +4,7 @@ tiny-webrtc-gw is a self-contained webRTC video/audio multiplex server daemon fo
 The simplest way to set up a one-to-many webRTC video broadcast session.
 
 (screenshot here)
-![screenshot](https://www.domain17.net/justin/tiny-webrtc-gw-screenshot.png)
+![screenshot](http://www.domain17.net/justin/tiny-webrtc-gw-screenshot.png)
 
 Head over to the demo!
 
