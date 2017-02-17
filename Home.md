@@ -1,7 +1,7 @@
 Welcome to the tiny-webrtc-gw wiki!
 
 tiny-webrtc-gw is a self-contained webRTC video/audio multiplex server daemon for linux.
-The simplest way to set up a one-to-many webRTC video broadcast session.
+The simplest way to host one-to-many webRTC video broadcast session from your browser.
 
 (screenshot here)
 ![screenshot](http://www.domain17.net/justin/tiny-webrtc-gw-screenshot.png)
@@ -18,4 +18,4 @@ Hot features:
 * picture-loss-indicators / send/receiver quality reports
 * end-to-end encrypted
 * chrome/firefox/opera support
-* NEW11!!! iOS support via native client: https://github.com/justinb01981/apprtc-ios
+* iOS support via native client: https://github.com/justinb01981/apprtc-ios
