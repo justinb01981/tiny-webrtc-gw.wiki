@@ -18,3 +18,4 @@ Hot features:
 * picture-loss-indicators / send/receiver quality reports
 * end-to-end encrypted
 * chrome/firefox/opera support
+* NEW11!!! iOS support via native client: https://github.com/justinb01981/apprtc-ios
